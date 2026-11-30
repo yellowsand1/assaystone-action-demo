@@ -10,4 +10,4 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - uses: yellowsand1/assaystone@v0.40.1
+      - uses: yellowsand1/assaystone@v0.41.0
